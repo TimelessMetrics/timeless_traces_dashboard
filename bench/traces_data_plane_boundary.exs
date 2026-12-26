@@ -8,7 +8,7 @@ defmodule TracesDataPlaneBoundaryBench do
 
   def run do
     workspace = Path.expand("../..", __DIR__)
-    libsql = Path.join(workspace, "timeless-libsql")
+    libsql = Path.join(workspace, "timeless-sqlite")
 
     binary =
       System.get_env("TIMELESS_TRACES_API_BINARY") ||

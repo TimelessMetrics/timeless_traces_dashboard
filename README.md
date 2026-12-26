@@ -18,7 +18,7 @@
 
 > "I found it ironic that the first thing you do to time series data is squash the timestamp. That's how the name Timeless was born." --Mark Cotner
 
-Phoenix [LiveDashboard](https://github.com/phoenixframework/phoenix_live_dashboard) page for browsing OpenTelemetry spans stored by [TimelessTraces](https://github.com/awksedgreep/timeless_traces).
+Phoenix [LiveDashboard](https://github.com/phoenixframework/phoenix_live_dashboard) page for browsing OpenTelemetry spans stored by [TimelessTraces](https://github.com/TimelessMetrics/timeless_traces).
 
 Provides four tabs:
 
@@ -169,7 +169,7 @@ This does not apply to metrics or logs -- the metrics Reporter uses `:telemetry`
 
 ## Requirements
 
-- [TimelessTraces](https://github.com/awksedgreep/timeless_traces) must be running in your application
+- [TimelessTraces](https://github.com/TimelessMetrics/timeless_traces) must be running in your application
 - Phoenix LiveDashboard ~> 0.8
 - Phoenix LiveView ~> 1.0
 

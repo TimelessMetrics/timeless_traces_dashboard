@@ -8,7 +8,7 @@ defmodule TimelessTracesDashboard.DataPlaneIntegrationTest do
   alias TimelessTracesDashboard.DataPlane.Process, as: DataPlaneProcess
   alias TimelessTracesDashboard.Page
 
-  @libsql Path.expand("../../timeless-libsql", __DIR__)
+  @libsql Path.expand("../../timeless-sqlite", __DIR__)
   @binary Path.join(@libsql, "servers/target/release/timeless-traces-api")
   @extension Path.join(@libsql, "target/release/libtimeless_ext.so")
   @rich_fixture Path.expand(
@@ -156,7 +156,7 @@ defmodule TimelessTracesDashboard.DataPlaneIntegrationTest do
       assert :ok = await_os_process_down(final_os_pid, 500)
     end
   else
-    @tag skip: "build timeless-libsql and timeless-traces-api release artifacts to run this gate"
+    @tag skip: "build timeless-sqlite and timeless-traces-api release artifacts to run this gate"
     test "dashboard survives SIGKILL and normal OTP shutdown flushes and reaps the child", do: :ok
   end
 
