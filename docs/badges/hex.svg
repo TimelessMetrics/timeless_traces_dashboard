@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="88" height="20" role="img" aria-label="hex: v0.3.24">
+  <title>hex: v0.3.24</title>
+  <rect width="88" height="20" rx="3" fill="#555"/>
+  <rect x="31" width="57" height="20" rx="3" fill="#007ec6"/>
+  <rect x="31" width="4" height="20" fill="#007ec6"/>
+  <g fill="#fff" text-anchor="middle" font-family="Verdana,Geneva,DejaVu Sans,sans-serif" font-size="11">
+    <text x="15.5" y="14">hex</text>
+    <text x="59.5" y="14">v0.3.24</text>
+  </g>
+</svg>
